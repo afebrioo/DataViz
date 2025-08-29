@@ -1,0 +1,143 @@
+body, .main, .block-container {
+    background-color: #ffffff !important;
+    color: #000000;
+}
+
+.stSelectbox > div, .stTextInput > div, .stNumberInput > div, .stDateInput > div,
+.stMultiSelect > div, .stSlider > div, .stCheckbox > div {
+    background-color: #ffffff !important;
+    border-radius: 8px;
+    padding: 4px 8px;
+    color: #000 !important;
+    font-size: 14px;
+    border: 1px solid #ccc;
+}
+
+.stSelectbox label, .stMultiSelect label, .stTextInput label, .stNumberInput label,
+.stDateInput label, .stSlider label, .stCheckbox label {
+    color: #000 !important;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+.css-1wa3eu0-placeholder {
+    color: #888 !important;
+}
+
+.stButton > button {
+    background-color: #0047ab;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 20px;
+    border: none;
+}
+
+.stButton > button, .stDownloadButton > button {
+    background-color: transparent !important;
+    border: 2px solid #00bfff !important;
+    color: #00bfff !important;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 24px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 6px rgba(0, 191, 255, 0.4);
+}
+
+.stButton > button:hover, .stDownloadButton > button:hover {
+    background-color: rgba(0, 191, 255, 0.1) !important;
+    transform: scale(1.05);
+    box-shadow: 0 0 14px rgba(0, 191, 255, 0.9);
+    color: #00e4ff !important;
+    border-color: #00e4ff !important;
+} 
+
+h1, .stApp h1 {
+    color: #002b5b;
+    font-weight: 700;
+}
+
+[data-baseweb="slider"] div[role="presentation"] > div {
+    background-color: #ffffff !important;
+    color: #0047ab !important;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 2px 6px;
+    box-shadow: 0 0 4px rgba(0, 191, 255, 0.2);
+}
+
+[data-baseweb="slider"] div[aria-label="slider-value"] {
+    color: #00bfff !important;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="checkbox"]:checked ~ div[data-testid="stCheckbox"] {
+    background-color: #00bfff !important;
+    border-color: #00bfff !important;
+}
+
+input[type="checkbox"]:checked ~ div[data-testid="stCheckbox"] svg {
+    fill: white !important;
+}
+
+.stCheckbox > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stCheckbox label:hover {
+    color: #00bfff !important;
+}
+
+[data-baseweb="slider"] div[data-testid="stTickBar"] > div:first-child {
+    background-color: rgba(0, 191, 255, 0.2) !important;
+}
+
+.stSlider div[role="progressbar"] {
+    background-color: #00bfff !important;
+}
+
+
+.stSlider div[data-testid="stProgress"] > div:first-child {
+    background-color: #e0f7ff !important; 
+}
+
+[data-baseweb="slider"] div[role="slider"] {
+    background-color: #00bfff !important;
+    border: 3px solid #ffffff !important;
+    box-shadow: 0 0 8px rgba(0, 191, 255, 0.9) !important;
+    transition: transform 0.2s ease-in-out;
+}
+
+[data-baseweb="slider"] div[role="slider"]:hover {
+    transform: scale(1.2);
+}
+
+.stSlider label, .stCheckbox label {
+    font-weight: 600;
+    color: #003366 !important;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stSlider label::before,
+.stCheckbox label::before {
+    filter: drop-shadow(0 0 2px rgba(0, 162, 255, 0.8));
+}
+
+.stSlider, .stCheckbox {
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+.footer-hero .main-logo {
+    max-width: 280px;  
+    height: auto;
+    margin-top: 12px;
+}

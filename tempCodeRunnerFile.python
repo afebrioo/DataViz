@@ -1,0 +1,18 @@
+from lida import Manager
+from lida.datamodel import Goal
+import pandas as pd
+
+# Load datamu
+df = pd.read_csv("C:/College/DataViz/Harga Nasional Last 1 Year.csv")
+
+# Init LIDA Manager dengan HuggingFace (Gratis)
+lida = Manager(llm="gpt-4.1", api_key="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")  # Ga perlu API key kalau model public
+
+# Pilih task/goal
+goals = lida.goals
+goal = Goal(question="Apa insight dari fluktuasi harga cabai merah?", visualization="line")  # bisa diganti
+
+# Generate insight dari df
+explanations = lida.summarize(df, goal=goal)
+for e in explanations:
+    print("💡", e.text)
